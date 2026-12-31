@@ -1,0 +1,8 @@
+:root { color-scheme: light dark; --accent: #3F7F8C; }
+body { font: 17px/1.6 system-ui, Roboto, sans-serif; max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+header { display: flex; align-items: center; gap: 16px; }
+header img { width: 64px; height: 64px; }
+h1 { margin: 0; font-size: 28px; }
+h2 { margin-top: 32px; font-size: 20px; color: var(--accent); }
+a { color: var(--accent); }
+footer { margin-top: 48px; font-size: 14px; opacity: .7; }
